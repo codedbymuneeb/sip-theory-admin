@@ -1,0 +1,6 @@
+# Block direct web access to secrets and internal PHP config
+<FilesMatch "^(\.env|config\.php)$">
+    Require all denied
+</FilesMatch>
+
+Options -Indexes
